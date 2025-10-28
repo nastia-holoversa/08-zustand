@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       openGraph: {
         title,
         description,
-        url: `https://07-routing-nextjs-three-gamma.vercel.app/notes/${id}`,
+        url: `https://08-zustand-navy-three.vercel.app/notes/${id}`,
         images: [
           {
             url: "https://ac.goit.global/fullstack/react/notehub-og-meta.jpg",
@@ -47,7 +47,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       openGraph: {
         title: "Note not found | NoteHub",
         description: "This note does not exist or was removed.",
-        url: `https://07-routing-nextjs-three-gamma.vercel.app/notes/${id}`,
+        url: `https://08-zustand-navy-three.vercel.app/notes/${id}`,
         images: [
           {
             url: "https://ac.goit.global/fullstack/react/notehub-og-meta.jpg",

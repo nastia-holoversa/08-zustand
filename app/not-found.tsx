@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     title: "404 — Page not found | NoteHub",
     description:
       "This page does not exist. Visit NoteHub to create and organize your notes with ease.",
-    url: "https://07-routing-nextjs-three-gamma.vercel.app/not-found",
+    url: "https://08-zustand-navy-three.vercel.app/not-found",
     images: [
       {
         url: "https://ac.goit.global/fullstack/react/notehub-og-meta.jpg",

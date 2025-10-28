@@ -36,8 +36,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description,
       url:
         validTag === "All"
-          ? "https://07-routing-nextjs-three-gamma.vercel.app/notes/filter/all"
-          : `https://07-routing-nextjs-three-gamma.vercel.app/notes/filter/${validTag.toLowerCase()}`,
+          ? "https://08-zustand-navy-three.vercel.app/notes/filter/all"
+          : `https://08-zustand-navy-three.vercel.app/notes/filter/${validTag.toLowerCase()}`,
       images: [
         {
           url: "https://ac.goit.global/fullstack/react/notehub-og-meta.jpg",
@@ -72,9 +72,7 @@ export default async function NotesFilterPage({ params }: Props) {
       queryKey: ["notes", queryParams],
       queryFn: () => fetchNotes(queryParams),
     });
-    console.log("Prefetch success");
-  } catch (error) {
-    console.error("Prefetch error:", error);
+  } catch {
   }
 
   const validTag = tag && tag.toLowerCase() !== "all" && isNoteTag(tag) ? tag : undefined;
